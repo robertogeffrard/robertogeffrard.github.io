@@ -1,29 +1,127 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Roberto Geffrard ePortfolio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roberto Geffrard — Software Engineer · AI Systems · Cybersecurity</title>
+<meta name="description" content="Portfolio of Roberto Geffrard: computer science graduate building local AI systems, full-stack apps, trading infrastructure, and security tooling.">
+<style>
+  :root{--bg:#0d0f12;--panel:#15181d;--line:#262b33;--text:#e7e9ec;--muted:#9aa3ae;--amber:#f5a524;--cyan:#22d3ee}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--cyan);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+  header{padding:88px 0 56px;border-bottom:1px solid var(--line)}
+  .eyebrow{color:var(--amber);font:600 13px/1 ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase}
+  h1{font-size:clamp(36px,6vw,56px);line-height:1.1;margin:14px 0 16px;letter-spacing:-.02em}
+  .lead{color:var(--muted);font-size:19px;max-width:640px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .btn{border:1px solid var(--line);padding:10px 18px;border-radius:8px;color:var(--text);font-weight:600}
+  .btn.primary{background:var(--amber);color:#111;border-color:var(--amber)}
+  .btn:hover{text-decoration:none;border-color:var(--cyan)}
+  section{padding:56px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:14px;color:var(--muted);font-family:ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;margin-bottom:24px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column}
+  .card.feature{border-color:#3a3220}
+  .card h3{font-size:19px;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:15px;flex:1}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 10px}
+  .tags span{font:12px ui-monospace,Menlo,monospace;color:var(--cyan);border:1px solid #1d3b43;border-radius:5px;padding:2px 7px}
+  .card .link{font-size:14px;font-weight:600}
+  .private{font-size:13px;color:var(--muted)}
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+  .skills h3{font-size:15px;color:var(--amber);margin-bottom:6px}
+  .skills p{color:var(--muted);font-size:15px}
+  footer{padding:40px 0 64px;color:var(--muted);font-size:14px}
+</style>
 </head>
-
 <body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Software Engineer · AI Systems · Cybersecurity</div>
+    <h1>Roberto Geffrard</h1>
+    <p class="lead">Computer science graduate in Florida. I build systems end to end: local AI assistants that run on my own hardware, full-stack web apps, trading infrastructure with strict risk controls, and security tooling.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/robertogeffrard">GitHub</a>
+      <a class="btn" href="mailto:rgeffrard2020@gmail.com">Email me</a>
+      <a class="btn" href="#projects">See projects</a>
+    </div>
+  </div>
+</header>
 
-<h1>Roberto Geffrard</h1>
-<h2>Computer Science Portfolio</h2>
+<section id="projects">
+  <div class="wrap">
+    <h2>Featured projects</h2>
+    <div class="grid">
+      <div class="card feature">
+        <h3>Ultron: Local AI Voice Assistant</h3>
+        <p>A privacy-first voice assistant that runs entirely on local hardware. Home Assistant handles wake word, speech-to-text, and text-to-speech, and a local LLM handles reasoning, memory, and smart-home actions.</p>
+        <div class="tags"><span>Python</span><span>FastAPI</span><span>Ollama</span><span>ChromaDB</span><span>Home Assistant</span></div>
+        <a class="link" href="https://github.com/robertogeffrard/ultron">View repo →</a>
+      </div>
+      <div class="card feature">
+        <h3>Local AI Bridge (Home Assistant integration)</h3>
+        <p>A custom integration that connects Home Assistant Assist to any self-hosted AI backend over HTTP. It has an async client, a UI config flow, and implements Home Assistant's ConversationEntity API.</p>
+        <div class="tags"><span>Python</span><span>asyncio</span><span>aiohttp</span><span>Home Assistant</span></div>
+        <a class="link" href="https://github.com/robertogeffrard/homeassistant-local-ai-bridge">View repo →</a>
+      </div>
+      <div class="card feature">
+        <h3>Stock Trader 2.0: Intraday Trading Platform</h3>
+        <p>An Alpaca-based trading platform with a FastAPI backend (33 routes plus a WebSocket feed), a 12-check pre-trade safety gate, simulation, paper, and live modes, and a React terminal dashboard. AI scores and filters trades, rule-based strategies generate the signals, and a risk manager makes the final call.</p>
+        <div class="tags"><span>Python</span><span>FastAPI</span><span>React</span><span>WebSockets</span><span>pytest</span></div>
+        <span class="private">Code available on request</span>
+      </div>
+      <div class="card">
+        <h3>Animal Rescue Dashboard</h3>
+        <p>An interactive dashboard that matches shelter dogs to rescue roles. A filterable data table, a geolocation map, and charts stay in sync, backed by a reusable MongoDB CRUD module.</p>
+        <div class="tags"><span>Python</span><span>MongoDB</span><span>Plotly Dash</span><span>Pandas</span></div>
+        <span class="private">Code available on request</span>
+      </div>
+      <div class="card">
+        <h3>Java Services with JUnit 5</h3>
+        <p>Contact, task, and appointment services built test-first, with 25 unit tests covering validation rules and edge cases.</p>
+        <div class="tags"><span>Java</span><span>JUnit 5</span><span>TDD</span></div>
+        <span class="private">Code available on request</span>
+      </div>
+      <div class="card">
+        <h3>OpenGL 3D Scene</h3>
+        <p>A real-time C++ OpenGL scene with textured meshes, multiple light sources, and a free-fly camera that switches between perspective and orthographic views.</p>
+        <div class="tags"><span>C++</span><span>OpenGL</span><span>GLFW</span><span>GLM</span></div>
+        <span class="private">Code available on request</span>
+      </div>
+      <div class="card">
+        <h3>Q-Learning Pirate Agent</h3>
+        <p>A deep Q-learning agent with experience replay and ε-greedy exploration that learns to solve a treasure maze.</p>
+        <div class="tags"><span>Python</span><span>Keras</span><span>Reinforcement Learning</span></div>
+        <span class="private">Code available on request</span>
+      </div>
+      <div class="card">
+        <h3>Compound Interest Calculator</h3>
+        <p>An object-oriented C++ console app that projects investment growth with monthly deposits and prints year-by-year reports.</p>
+        <div class="tags"><span>C++</span><span>OOP</span></div>
+        <a class="link" href="https://github.com/robertogeffrard/compound-interest-calculator-cpp">View repo →</a>
+      </div>
+    </div>
+  </div>
+</section>
 
-<p>Welcome to my ePortfolio.</p>
+<section>
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Languages</h3><p>Python, Java, C++, JavaScript/TypeScript, Swift, SQL</p></div>
+      <div><h3>Backend &amp; Web</h3><p>FastAPI, Node/Express, Angular, React, REST, WebSockets</p></div>
+      <div><h3>AI / ML</h3><p>Local LLMs (Ollama), vector memory (ChromaDB), speech pipelines, reinforcement learning</p></div>
+      <div><h3>Data &amp; Cloud</h3><p>MongoDB, PostgreSQL, SQLite, AWS (Lambda, S3, DynamoDB, IAM), Docker</p></div>
+      <div><h3>Security</h3><p>Secure coding, SHA-256 integrity checks, TLS, dependency vulnerability scanning</p></div>
+      <div><h3>Practices</h3><p>Unit testing, Agile/Scrum, UML and system design, Git</p></div>
+    </div>
+  </div>
+</section>
 
-<h3>About Me</h3>
-<p>I am a computer science graduate with interests in software development, AI systems, and machine learning.</p>
-
-<h3>Projects</h3>
-<ul>
-<li>AI Voice assistant</li>
-<li>AI Trading Agent</li>
-<li>Web Applications</li>
-</ul>
-
-<h3>Contact</h3>
-<p>Email: rgeffrard2020@email.com</p>
-<p>Phone: (561) 383-1839</p>
-
+<footer>
+  <div class="wrap">Roberto Geffrard · <a href="mailto:rgeffrard2020@gmail.com">rgeffrard2020@gmail.com</a> · (561) 383-1839 · <a href="https://github.com/robertogeffrard">github.com/robertogeffrard</a></div>
+</footer>
 </body>
 </html>
